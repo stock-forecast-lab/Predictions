@@ -1,0 +1,7 @@
+{
+  "market": "US",
+  "model_version": "v1.5-multihorizon",
+  "rows": 1507,
+  "csv_file": "evaluation_US_v1.5-multihorizon_20261202T174647Z_46934418186_1_982aef54.csv",
+  "csv_sha256": "e27e53bcda0fda6bcb638e5104c7f365439605846f3d66ef0f494388978980a0"
+}

@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "source_file": "predictions/US/2026-12-01_h20_for_2026-12-30_v1.5-multihorizon_20261202T182239Z_46934418186_1_016d5374.csv",
+  "source_sha256": "e1432a47c49650f3eac6e7dce9ffd6a1c6a8b65ae8abb7d0087691a5ae76a715",
+  "csv_file": "2026-12-01_h20_for_2026-12-30_v1.5-multihorizon_20261202T182239Z_46934418186_1_016d5374_78271d3df9cc244c.csv",
+  "csv_sha256": "915bd230763d036f197f8d23df2199052e87cf0fc7477e5729c17fc26774de38"
+}
