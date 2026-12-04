@@ -1,0 +1,2 @@
+date,close,market,benchmark,return_basis,source
+2026-12-04,59944.73046875,JP,NIKKEI225,price_index,Yahoo Finance ^N225
