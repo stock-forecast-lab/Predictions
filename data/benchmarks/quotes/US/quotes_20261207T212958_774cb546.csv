@@ -1,0 +1,2 @@
+date,close,market,benchmark,return_basis,source
+2026-12-07,7222.5400390625,US,SP500,price_index,Yahoo Finance ^GSPC
