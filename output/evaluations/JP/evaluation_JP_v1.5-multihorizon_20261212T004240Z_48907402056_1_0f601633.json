@@ -1,0 +1,7 @@
+{
+  "market": "JP",
+  "model_version": "v1.5-multihorizon",
+  "rows": 1503,
+  "csv_file": "evaluation_JP_v1.5-multihorizon_20261212T004240Z_48907402056_1_0f601633.csv",
+  "csv_sha256": "be90a0ce936d2a11ee98dbadbc68728460a25f7c9d324a97bb7f028f7e671c96"
+}
