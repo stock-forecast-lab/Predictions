@@ -1,0 +1,169 @@
+{
+  "market": "US",
+  "data_last_observation_date": "2026-12-14",
+  "forecast_cutoff_at_utc": "2026-12-14 21:00:00+00:00",
+  "settings": {
+    "sets": [
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "horizons": [
+      1,
+      5,
+      20
+    ],
+    "models": null,
+    "train_sessions": 756,
+    "profile": "standard",
+    "estimator_parameters": {
+      "rf_trees": 250,
+      "rf_depth": null,
+      "xgb_trees": 300,
+      "xgb_depth": 4,
+      "xgb_tree_method": "auto"
+    }
+  },
+  "settings_sha256": "2d741646ddef7fb56172850b1e46814cc20fe5fb6700d6f119163782201b377c",
+  "features": {
+    "M1": [
+      "ret1",
+      "ret5",
+      "ret20",
+      "ret60",
+      "vol20",
+      "vol60",
+      "vol_z20",
+      "hl20",
+      "ma20_gap",
+      "ma60_gap",
+      "mkt_ret1",
+      "rel_ret20"
+    ],
+    "M2": [
+      "ret1",
+      "ret5",
+      "ret20",
+      "ret60",
+      "vol20",
+      "vol60",
+      "vol_z20",
+      "hl20",
+      "ma20_gap",
+      "ma60_gap",
+      "mkt_ret1",
+      "rel_ret20",
+      "fx_ret1",
+      "fx_ret20",
+      "us2y",
+      "us2y_change20",
+      "us10y",
+      "us10y_change20",
+      "credit",
+      "credit_change20",
+      "vix",
+      "vix_change20",
+      "term_spread"
+    ],
+    "M3": [
+      "ret1",
+      "ret5",
+      "ret20",
+      "ret60",
+      "vol20",
+      "vol60",
+      "vol_z20",
+      "hl20",
+      "ma20_gap",
+      "ma60_gap",
+      "mkt_ret1",
+      "rel_ret20",
+      "fx_ret1",
+      "fx_ret20",
+      "us2y",
+      "us2y_change20",
+      "us10y",
+      "us10y_change20",
+      "credit",
+      "credit_change20",
+      "vix",
+      "vix_change20",
+      "term_spread",
+      "us_cpi_yoy",
+      "us_ip_yoy",
+      "us_unemployment",
+      "us_short_rate"
+    ]
+  },
+  "universe": {
+    "name": "SP500",
+    "snapshot": "data/universes/US/2026-12-14_867fae1abc0d.csv",
+    "sha256": "867fae1abc0d2d3dfb9ee874eb614a8ebc544b5b45d3e9a175833e3af1576c1d",
+    "count": 503
+  },
+  "context_sources": {
+    "DEXJPUS": {
+      "sha256": "a791a20d370ad8d99800a5f359c7410029ea21928f690af0fd2c3966fb3f9cd7",
+      "last_available_at": "2026-12-09 00:00:00+00:00",
+      "last_observation_date": "2026-12-04 00:00:00",
+      "n_vintage_records": 7549
+    },
+    "DGS2": {
+      "sha256": "12d09cabc7958052f7ad7c1617aec821d0621759858cb6eae9b9a5d84f315a4e",
+      "last_available_at": "2026-12-13 00:00:00+00:00",
+      "last_observation_date": "2026-12-10 00:00:00",
+      "n_vintage_records": 7552
+    },
+    "DGS10": {
+      "sha256": "7b1f4f67912957908d3e21c780a864c8acc120bca254776a819217842fedba16",
+      "last_available_at": "2026-12-13 00:00:00+00:00",
+      "last_observation_date": "2026-12-10 00:00:00",
+      "n_vintage_records": 7554
+    },
+    "BAA10Y": {
+      "sha256": "19f374a2fb2cf7e6ff78257d4755cf6570294c97dd115515e8881a16e3a5d9dc",
+      "last_available_at": "2026-12-13 00:00:00+00:00",
+      "last_observation_date": "2026-12-10 00:00:00",
+      "n_vintage_records": 7564
+    },
+    "VIXCLS": {
+      "sha256": "9ae82df94dad40fbdc2ad8e724142e0811361498a666aa805fb1629cfe0025a8",
+      "last_available_at": "2026-12-13 00:00:00+00:00",
+      "last_observation_date": "2026-12-11 00:00:00",
+      "n_vintage_records": 7563
+    },
+    "CPIAUCSL": {
+      "sha256": "626fa6175f9a7fd1317c34dd5e7a48f6971ec9179d120eac92ab416513a409fa",
+      "last_available_at": "2026-12-12 00:00:00+00:00",
+      "last_observation_date": "2026-11-01 00:00:00",
+      "n_vintage_records": 1007
+    },
+    "INDPRO": {
+      "sha256": "16aaeebed607d954c24ecc81004144b110e25b0f6471f83447ea6a87ea25b068",
+      "last_available_at": "2026-11-26 00:00:00+00:00",
+      "last_observation_date": "2026-10-01 00:00:00",
+      "n_vintage_records": 2209
+    },
+    "UNRATE": {
+      "sha256": "2d8760dff987c6852e355f8fab4add7d2d89d5fbdc9e09912afe447f352e3898",
+      "last_available_at": "2026-12-06 00:00:00+00:00",
+      "last_observation_date": "2026-11-01 00:00:00",
+      "n_vintage_records": 465
+    },
+    "FEDFUNDS": {
+      "sha256": "0252f9d8f12dea27d248fdd7bf2754384a02f1fd5a78e243d45fead7785212c9",
+      "last_available_at": "2026-12-03 00:00:00+00:00",
+      "last_observation_date": "2026-11-01 00:00:00",
+      "n_vintage_records": 345
+    }
+  },
+  "vintage_delay_days": 2,
+  "rows": 36072,
+  "survivorship_bias_in_historical_training": true,
+  "csv_file": "2026-12-14_v2.0.0_20261215T163427_c0cf25c0.csv",
+  "csv_sha256": "22857a518fe788a4733e967ca5e6897cccb400af96f0e52be4c3069346b831f3",
+  "created_at_utc": "2026-12-15T16:34:27.670183+00:00",
+  "model_version": "v2.0.0",
+  "github_sha": "c900fef8c72a223e23034929ad5ac9592806a9fb",
+  "github_run_id": "49585433191"
+}

@@ -1,0 +1,10 @@
+{
+  "market": "US",
+  "rows": 71712,
+  "csv_file": "evaluation_20261215T161301_ee71af46.csv",
+  "csv_sha256": "14f2724b1cb46d909cf186a5a87e5f3dbbbb94291b876c9a58d09fea58f5ce17",
+  "created_at_utc": "2026-12-15T16:13:02.321112+00:00",
+  "model_version": "v2.0.0",
+  "github_sha": "c900fef8c72a223e23034929ad5ac9592806a9fb",
+  "github_run_id": "49585433191"
+}
