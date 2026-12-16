@@ -1,0 +1,6 @@
+{
+  "kind": "benchmark_quotes",
+  "csv_file": "quotes_20261216T101404_c1fbcee2.csv",
+  "csv_sha256": "47628a5e5a286d5d54151ddc0185d9f27b691be617da31e2b34132b132003f1f",
+  "retrieved_at_utc": "2026-12-16T10:14:04.623164+00:00"
+}
