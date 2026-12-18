@@ -1,0 +1,10 @@
+{
+  "market": "JP",
+  "rows": 11952,
+  "csv_file": "evaluation_20261218T141943_f1b330f6.csv",
+  "csv_sha256": "04aad8b09419ba605b471a9af9891955d09cb40f49f3eaabce4a5b5d641a56ea",
+  "created_at_utc": "2026-12-18T14:19:44.013178+00:00",
+  "model_version": "v2.0.0",
+  "github_sha": "37c182262672e248291e4297405a4b8625494163",
+  "github_run_id": "50313355898"
+}
