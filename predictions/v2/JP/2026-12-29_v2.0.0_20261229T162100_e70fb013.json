@@ -1,0 +1,176 @@
+{
+  "market": "JP",
+  "data_last_observation_date": "2026-12-29",
+  "forecast_cutoff_at_utc": "2026-12-29 06:30:00+00:00",
+  "settings": {
+    "sets": [
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "horizons": [
+      1,
+      5,
+      20
+    ],
+    "models": null,
+    "train_sessions": 756,
+    "profile": "standard",
+    "estimator_parameters": {
+      "rf_trees": 250,
+      "rf_depth": null,
+      "xgb_trees": 300,
+      "xgb_depth": 4,
+      "xgb_tree_method": "auto"
+    }
+  },
+  "settings_sha256": "2d741646ddef7fb56172850b1e46814cc20fe5fb6700d6f119163782201b377c",
+  "features": {
+    "M1": [
+      "ret1",
+      "ret5",
+      "ret20",
+      "ret60",
+      "vol20",
+      "vol60",
+      "vol_z20",
+      "hl20",
+      "ma20_gap",
+      "ma60_gap",
+      "mkt_ret1",
+      "rel_ret20"
+    ],
+    "M2": [
+      "ret1",
+      "ret5",
+      "ret20",
+      "ret60",
+      "vol20",
+      "vol60",
+      "vol_z20",
+      "hl20",
+      "ma20_gap",
+      "ma60_gap",
+      "mkt_ret1",
+      "rel_ret20",
+      "fx_ret1",
+      "fx_ret20",
+      "us2y",
+      "us2y_change20",
+      "us10y",
+      "us10y_change20",
+      "credit",
+      "credit_change20",
+      "vix",
+      "vix_change20",
+      "term_spread"
+    ],
+    "M3": [
+      "ret1",
+      "ret5",
+      "ret20",
+      "ret60",
+      "vol20",
+      "vol60",
+      "vol_z20",
+      "hl20",
+      "ma20_gap",
+      "ma60_gap",
+      "mkt_ret1",
+      "rel_ret20",
+      "fx_ret1",
+      "fx_ret20",
+      "us2y",
+      "us2y_change20",
+      "us10y",
+      "us10y_change20",
+      "credit",
+      "credit_change20",
+      "vix",
+      "vix_change20",
+      "term_spread",
+      "us_cpi_yoy",
+      "jp_ip_yoy",
+      "jp_unemployment",
+      "jp_short_rate",
+      "jp10y"
+    ]
+  },
+  "universe": {
+    "name": "TOPIX500",
+    "snapshot": "data/universes/JP/2026-12-29_7d98c12a4754.csv",
+    "sha256": "7d98c12a4754ef11bb8ecba9cfbefd746f4d9b867de5dbba1234a3bac82bd85b",
+    "count": 501
+  },
+  "context_sources": {
+    "DEXJPUS": {
+      "sha256": "01b299dbb0d4f093ddfb4b266551fa5483b92865f6ee0adf7e197f9205e0c79d",
+      "last_available_at": "2026-12-23 00:00:00+00:00",
+      "last_observation_date": "2026-12-18 00:00:00",
+      "n_vintage_records": 7558
+    },
+    "DGS2": {
+      "sha256": "f865f39ce51424d0036ef2381afc98923610edd8cd3789e6d17f8d64a7d32976",
+      "last_available_at": "2026-12-25 00:00:00+00:00",
+      "last_observation_date": "2026-12-22 00:00:00",
+      "n_vintage_records": 7561
+    },
+    "DGS10": {
+      "sha256": "fed085afba444257e08d8b36f92e630f8ef5c95ec7bd10310c7946c5d410f692",
+      "last_available_at": "2026-12-25 00:00:00+00:00",
+      "last_observation_date": "2026-12-22 00:00:00",
+      "n_vintage_records": 7563
+    },
+    "BAA10Y": {
+      "sha256": "9096444edb97bcf19c9832b77927b922aa5cb9ac199b471ab11bf704784c7a59",
+      "last_available_at": "2026-12-26 00:00:00+00:00",
+      "last_observation_date": "2026-12-23 00:00:00",
+      "n_vintage_records": 7572
+    },
+    "VIXCLS": {
+      "sha256": "95e1dfeb28efab40b76858422f060d2a791ec6f9c57c3ee2f7898048a2f9f395",
+      "last_available_at": "2026-12-26 00:00:00+00:00",
+      "last_observation_date": "2026-12-24 00:00:00",
+      "n_vintage_records": 7572
+    },
+    "CPIAUCSL": {
+      "sha256": "cbfd2c8dca1e5e3666f893f5643a10659e8ee8232887932fa145d403130f124c",
+      "last_available_at": "2026-12-12 00:00:00+00:00",
+      "last_observation_date": "2026-11-01 00:00:00",
+      "n_vintage_records": 1007
+    },
+    "JPNPRINTO01GYSAM": {
+      "sha256": "597e7de213eb38fb8a3a88046620265b310ec88f8ba8d2231afbf0891049ced5",
+      "last_available_at": "2026-12-17 00:00:00+00:00",
+      "last_observation_date": "2026-10-01 00:00:00",
+      "n_vintage_records": 1421
+    },
+    "LRHUTTTTJPM156S": {
+      "sha256": "768f36eed85ac92bebe39d020d6fad427664abbb62bb6c22eeafa7b676da94ad",
+      "last_available_at": "2026-12-17 00:00:00+00:00",
+      "last_observation_date": "2026-10-01 00:00:00",
+      "n_vintage_records": 416
+    },
+    "IRSTCI01JPM156N": {
+      "sha256": "4e521a8aa289eeb33b3a1b2e3250b77204fa95b7bc1d2a61ba1d7074aa72aba7",
+      "last_available_at": "2026-12-17 00:00:00+00:00",
+      "last_observation_date": "2026-11-01 00:00:00",
+      "n_vintage_records": 435
+    },
+    "IRLTLT01JPM156N": {
+      "sha256": "148b4fa2cca16796bf6decc4d40bf2fe9d2e76267af1006aec1aa1b6dece3d88",
+      "last_available_at": "2026-12-17 00:00:00+00:00",
+      "last_observation_date": "2026-11-01 00:00:00",
+      "n_vintage_records": 480
+    }
+  },
+  "vintage_delay_days": 2,
+  "rows": 35928,
+  "survivorship_bias_in_historical_training": true,
+  "csv_file": "2026-12-29_v2.0.0_20261229T162100_e70fb013.csv",
+  "csv_sha256": "305acfd710eb7d14362b791b34f89ab90e47c83f147a54afb98f99a101c51f09",
+  "created_at_utc": "2026-12-29T16:21:00.932864+00:00",
+  "model_version": "v2.0.0",
+  "github_sha": "b61cfbc24aca1c90a48d36709fde2862f5508610",
+  "github_run_id": "52557542248"
+}
